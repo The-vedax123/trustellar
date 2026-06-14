@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+target/
+
+# Environment
+.env
+.env.local
+
+# Build
+.next/
+out/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
